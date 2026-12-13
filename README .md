@@ -125,7 +125,7 @@ erDiagram
 
 **What "train run" means.** The source has no train number, so a run is defined as one scheduled departure: journey date, route and departure time. It is the unit that is delayed or cancelled. This is a derived definition, supported by a consistency check: every ticket on the same run has the same status and the same delay reason.
 
-Full details: [`docs/OLAP_Model_README.md`](docs/OLAP_Model_README.md).
+Full details: [`docs/OLAP_Model_README.md`](OLAP_Model_README.md).
 
 ---
 
