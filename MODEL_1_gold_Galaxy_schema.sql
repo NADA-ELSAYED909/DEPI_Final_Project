@@ -1,6 +1,6 @@
 -- Databricks notebook source
 -- =====================================================================
--- MODEL_1_gold_star_schema.sql | the galaxy schema (OLAP layer)
+-- MODEL_1_gold_galaxy_schema.sql | the galaxy schema (OLAP layer)
 -- Who    : Person 2 (OLAP model)
 -- Goal   : 2 fact tables + 5 dimensions + 1 bridge, read by Power BI
 -- Before : Person 1 said Silver is ready (28 PASS)
