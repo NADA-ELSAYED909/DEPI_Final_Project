@@ -41,7 +41,7 @@ ALTER TABLE railway_gold.fact_ticket ALTER COLUMN railcard
 
 -- COMMAND ----------
 
--- 3) Keys (informational: they document the star schema; Databricks does not enforce PK/FK)
+-- 3) Keys (informational: they document the galaxy  schema; Databricks does not enforce PK/FK)
 ALTER TABLE railway_gold.dim_route   ALTER COLUMN route_code SET NOT NULL;
 ALTER TABLE railway_gold.dim_route   ADD CONSTRAINT pk_dim_route PRIMARY KEY (route_code);
 ALTER TABLE railway_gold.dim_station ALTER COLUMN station_code SET NOT NULL;
