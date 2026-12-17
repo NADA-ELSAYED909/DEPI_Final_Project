@@ -1,6 +1,6 @@
 -- Databricks notebook source
 -- =====================================================================
--- ANALYSIS_2_olap_operations.sql | the 5 OLAP operations on our star schema
+-- ANALYSIS_2_olap_operations.sql | the 5 OLAP operations on our galaxy schema
 -- Who : Person 3 (SQL analysis)
 -- Goal : show roll-up, drill-down, slice, dice and pivot with real business questions
 -- Before : ANALYSIS_1 ran
